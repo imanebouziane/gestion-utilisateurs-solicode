@@ -162,7 +162,7 @@ Elles ne font **aucune requête SQL**.
 | `getStatutBadge()` | `string` | Retourne `"success"` ou `"secondary"` (classe CSS Bootstrap) |
 | `getRoleLabel()` | `string` | Retourne le rôle formaté : `"Apprenant"`, `"Formateur"`, `"Admin"` |
 
-> **Conseil :** Testez cette classe dans un fichier `test.php` temporaire **avant** de toucher à la base de données.
+> **PROTOTYPE :** Testez cette classe dans un fichier `test.php` temporaire **avant** de toucher à la base de données.
 
 ```php
 <?php
