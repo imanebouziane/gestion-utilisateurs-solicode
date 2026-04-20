@@ -289,4 +289,11 @@ Reçoit un `?id=` en GET.
 
 ---
 
+## Contraintes techniques
+
+**Bonus :**
+Ajouter un login admin (nécessite un changement au niveau de la base de données, la classe User, ajout de nouvelles pages...)
+
+---
+
 *Solicode Tanger — Formation Développement Web · PHP Orienté Objet*
